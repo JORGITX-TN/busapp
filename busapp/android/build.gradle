@@ -1,0 +1,41 @@
+buildscript {
+    ext.kotlin_version = '1.7.10' // Versión de Kotlin
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:7.0.2' // Gradle plugin versión
+        classpath 'com.google.gms:google-services:4.4.2' // Servicios de Google
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+// Configuración de directorios de compilación
+rootProject.buildDir = "../build"
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+
+// Tarea de limpieza
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}
+
+// Configuración de extensiones para Flutter
+ext {
+    flutter = [
+        minSdkVersion    : 23,  // Cambiado a 23
+        targetSdkVersion : 33,  // Compatible con la mayoría de dispositivos actuales
+        compileSdkVersion: 33   // Versión de SDK de compilación
+    ]
+}

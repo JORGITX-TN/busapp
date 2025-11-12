@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "474882995473",
+    "project_id": "donbosco-transporte-escolar",
+    "storage_bucket": "donbosco-transporte-escolar.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:474882995473:android:a6ee003de450de7f62c8b0",
+        "android_client_info": {
+          "package_name": "com.example.busapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "474882995473-o2nqg3p5dfskk2acivu256cd91ffiedt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.busapp",
+            "certificate_hash": "dd0180495773577be3fb7a831426aeaaabab1ab6"
+          }
+        },
+        {
+          "client_id": "474882995473-aj1k3uhnrif63c1af2qlbi7ge4hm1282.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDujy7uyTDyV4eNMsfWoht7Hgxp2EYdKRA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "474882995473-aj1k3uhnrif63c1af2qlbi7ge4hm1282.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
